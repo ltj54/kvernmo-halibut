@@ -10,9 +10,7 @@ const anchors = { top: "#top", boat: "#joelma", fjord: "#fjorden", trips: "#ture
 
 export default function Home() {
   return (
-      <main id="top" lang="nb">
-      <div className="draft-note">Et uforpliktende forslag til nettside for Kvernmo Halibut</div>
-
+    <main id="top" lang="nb">
       <header className="site-header">
         <a className="brand" href={anchors.top} aria-label="Kvernmo Halibut, til toppen">
           <span className="brand-name">Kvernmo Halibut</span>
@@ -152,7 +150,7 @@ export default function Home() {
       <section className="trips-section" id="turer" aria-labelledby="trips-title">
         <div className="section-inner">
           <h2 id="trips-title">Med skipper eller uten mannskap</h2>
-          <p className="season-note">Planlagt oppstart for nye turer: fra ca. <time dateTime="2026-11-20">20. november 2026</time>. Ta kontakt for å avtale dato og varighet.</p>
+          <p className="season-note">Ta kontakt for å avtale dato, varighet og hva dere ønsker av turen.</p>
           <div className="trip-options">
             <article>
               <div><h3>Tur med Bjørne som skipper</h3><p>Bjørne tar roret og viser dere farvannet. Sammen finner dere ut hvor turen skal gå, ut fra vær og ønsker.</p></div>
@@ -179,7 +177,7 @@ export default function Home() {
           <div className="travel-details">
             <h3>Fra flyplassen til båten</h3>
             <p>For turene planlegges avreise fra Bukta i Alta, noen hundre meter fra flyplassen. Bjørne møter gjestene på Alta lufthavn med navneskilt og kjører dem til båten. Avtal ankomst og henting på forhånd.</p>
-            <p className="travel-note">Joelma ligger foreløpig i Korsfjord, en sidefjord til Altafjorden, og skal flyttes til Bukta før turene.</p>
+            <p className="travel-note">Bekreft avreisehavn og praktiske detaljer med Bjørne når turen avtales.</p>
             <h3>Før du bestiller reisen</h3>
             <p>Avtal dato, varighet og turmuligheter først. Fortell gjerne om du ønsker en dagstur eller en lengre seilas, og om det er hval, spekkhogger eller selve seilasen du er mest interessert i.</p>
             <p className="travel-note">Turen planlegges etter sesong, vær og forhold på fjorden. Observasjoner av dyreliv og nordlys kan ikke garanteres.</p>
@@ -189,7 +187,7 @@ export default function Home() {
 
       <footer className="site-footer">
         <div className="section-inner">
-          <div className="footer-bottom"><span>Uforpliktende konseptutkast</span><span>Kvernmo Halibut · Org.nr. {formattedOrganizationNumber}</span><a href={anchors.top}>Til toppen ↑</a></div>
+          <div className="footer-bottom"><span>Turer på Altafjorden</span><span>Kvernmo Halibut · Org.nr. {formattedOrganizationNumber}</span><a href={anchors.top}>Til toppen ↑</a></div>
         </div>
       </footer>
     </main>

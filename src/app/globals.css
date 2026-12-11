@@ -6,7 +6,6 @@ body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helveti
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
 figure{margin:0}
-.draft-note{padding:9px 16px;background:#294b50;color:#fff;font-size:11px;text-align:center}
 .site-header{position:sticky;top:0;z-index:20;width:100%;min-height:84px;padding:0 max(32px,calc((100% - 1240px)/2));margin:0 auto;display:flex;align-items:center;gap:36px;border-bottom:1px solid var(--line);background:var(--cream)}
 .brand{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-right:auto;font-size:18px;font-weight:700;letter-spacing:-.035em;line-height:1.1;white-space:nowrap}
 .brand-name{display:block}
@@ -169,7 +168,6 @@ figure{margin:0}
 }
 @media(max-width:620px){
   section[id],footer[id],.trip-contact{scroll-margin-top:132px}
-  .draft-note{font-size:10px}
   .site-header{min-height:73px;flex-wrap:wrap;gap:6px 15px;padding:11px 20px}.brand{font-size:16px}.brand small{font-size:9px}.site-header nav{order:3;width:100%;justify-content:space-between;padding:8px 0 4px;font-size:11px}.header-button{margin-left:auto;padding:9px 11px;font-size:10px}
   .hero{width:100%;margin:16px auto 0;display:flex;flex-direction:column-reverse;border-radius:0}.hero-photo{min-height:370px}.hero-copy{min-height:365px;padding:31px 22px 24px}.hero h1{max-width:400px;font-size:clamp(43px,12vw,60px)}.hero-copy>p:not(.location-label):not(.hero-aside){font-size:15px}.hero-links{gap:17px;margin-top:22px}.hero-aside{margin-top:27px;padding-top:0}
   .section-inner{width:calc(100% - 40px)}.boat-section,.fjord-section{padding:58px 0 62px}.boat-layout{grid-template-columns:1fr;gap:28px}.boat-photo{min-height:430px}.boat-copy{padding:0}.boat-copy h2,.fjord-copy h2,.inside-heading h2,.trips-section h2{font-size:38px}.boat-details{margin-top:22px}

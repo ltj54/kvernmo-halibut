@@ -6,9 +6,12 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!canIndexSite || !siteUrl) return [];
 
-  const now = new Date();
+  const norwegianUrl = `${siteUrl}/`;
+  const englishUrl = `${siteUrl}/en/`;
+  const languages = { "nb-NO": norwegianUrl, en: englishUrl, "x-default": norwegianUrl };
+
   return [
-    { url: `${siteUrl}/`, lastModified: now, changeFrequency: "monthly", priority: 1 },
-    { url: `${siteUrl}/en/`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: norwegianUrl, alternates: { languages } },
+    { url: englishUrl, alternates: { languages } },
   ];
 }

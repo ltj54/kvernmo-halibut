@@ -11,8 +11,6 @@ const anchors = { top: "#top", boat: "#joelma", fjord: "#fjorden", trips: "#ture
 export default function EnglishHome() {
   return (
     <main id="top" lang="en">
-      <div className="draft-note">A non-binding website concept for Kvernmo Halibut</div>
-
       <header className="site-header">
         <a className="brand" href={`${basePath}/en/#top`} aria-label="Kvernmo Halibut, back to top">
           <span className="brand-name">Kvernmo Halibut</span>
@@ -152,7 +150,7 @@ export default function EnglishHome() {
       <section className="trips-section" id="turer" aria-labelledby="trips-title">
         <div className="section-inner">
           <h2 id="trips-title">With a skipper or on your own</h2>
-          <p className="season-note">New trips are planned from around <time dateTime="2026-11-20">20 November 2026</time>. Contact Bjørne to agree on dates and trip length.</p>
+          <p className="season-note">Contact Bjørne to agree on dates, trip length and what you would like to do.</p>
           <div className="trip-options">
             <article>
               <div><h3>A trip with Bjørne as skipper</h3><p>Bjørne takes the helm and shows you the waters. You can plan the route together, depending on the weather and what you would like to see.</p></div>
@@ -179,7 +177,7 @@ export default function EnglishHome() {
           <div className="travel-details">
             <h3>From the airport to the boat</h3>
             <p>Trips are planned to depart from Bukta in Alta, a few hundred metres from the airport. Bjørne meets guests at Alta Airport with a name sign and drives them to the boat. Arrange your arrival and pickup in advance.</p>
-            <p className="travel-note">Joelma is currently in Korsfjord, a side fjord of Altafjord, and will move to Bukta before the trips.</p>
+            <p className="travel-note">Confirm the departure harbour and practical details with Bjørne when arranging your trip.</p>
             <h3>Before booking your travel</h3>
             <p>Agree on dates, trip length and options first. Tell Bjørne whether you are interested in a day trip or a longer sailing trip, and whether whales, orcas or sailing itself are your main interest.</p>
             <p className="travel-note">Plans depend on the season, weather and conditions on the fjord. Wildlife and northern lights sightings cannot be guaranteed.</p>
@@ -189,7 +187,7 @@ export default function EnglishHome() {
 
       <footer className="site-footer">
         <div className="section-inner">
-          <div className="footer-bottom"><span>Non-binding concept preview</span><span>Kvernmo Halibut · Org. no. {formattedOrganizationNumber}</span><a href={anchors.top}>Back to top ↑</a></div>
+          <div className="footer-bottom"><span>Trips on Altafjord</span><span>Kvernmo Halibut · Org. no. {formattedOrganizationNumber}</span><a href={anchors.top}>Back to top ↑</a></div>
         </div>
       </footer>
     </main>
